@@ -171,7 +171,7 @@ void create_jobs_task(void *pvParameters)
             sched.current_work_sent = false;
             sched.current_work_decoded = false;
             sched.sw_versions_rolled = 0;
-            sched.extranonce_2 = 0;
+            sched.extranonce_2 = 2000000000;
             sched.need_build = true;
             sched.exhausted = false;
 
