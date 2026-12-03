@@ -131,6 +131,7 @@ void create_jobs_task(void *pvParameters)
                                ? (sched.current_work_sent ? sched.current_work->version_mask : sched.current_version_mask)
                                : BIP320_VERSION_ROLLING_MASK;
         int job_interval_ms = (int)ASIC_get_asic_job_frequency_ms(GLOBAL_STATE, active_mask);
+        job_interval_ms = 2000;
 
         uint64_t wait_start_us = esp_timer_get_time();
         TickType_t wait_ticks = compute_wait_ticks(GLOBAL_STATE, &sched, job_interval_ms, wait_start_us);
