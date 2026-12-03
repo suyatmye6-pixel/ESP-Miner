@@ -885,7 +885,7 @@ int STRATUM_V1_configure_version_rolling(esp_transport_handle_t transport, int s
 {
     char configure_msg[BUFFER_SIZE];
     snprintf(configure_msg, sizeof(configure_msg),
-        "{\"id\":%d,\"method\":\"mining.configure\",\"params\":[[\"version-rolling\"],{\"version-rolling.mask\":\"ffffffff\"}]}\n",
+        "{\"id\":%d,\"method\":\"mining.configure\",\"params\":[[\"version-rolling\"],{\"version-rolling.mask\":\"00000000\"}]}\n",
         send_uid);
     debug_stratum_tx(configure_msg);
 
